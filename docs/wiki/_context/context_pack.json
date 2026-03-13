@@ -1,0 +1,31 @@
+{
+  "structure": {
+    "tree": "edge_infer/\n├── CMakeLists.txt\n├── models/\n│   └── config/\n│       ├── 21.json\n│       └── 30.json\n├── src/\n│   ├── backends/\n│   │   ├── ascend/\n│   │   │   ├── CMakeLists.txt\n│   │   │   ├── engine/\n│   │   │   │   ├── acl_resource.hpp\n│   │   │   │   ├── ascend_engine.cpp\n│   │   │   │   └── ascend_engine.h\n│   │   │   └── task/\n│   │   │       ├── base.cpp, base.h\n│   │   │       ├── detect.cpp, detect.h\n│   │   │       └── segment.cpp, segment.h\n│   │   ├── rknn/\n│   │   │   ├── CMakeLists.txt\n│   │   │   ├── engine/\n│   │   │   │   ├── rknn_engine.cpp\n│   │   │   │   └── rknn_engine.h\n│   │   │   ├── process/\n│   │   │   │   ├── rag_preprocess.cpp\n│   │   │   │   └── rag_preprocess.h\n│   │   │   └── task/\n│   │   │       ├── base.cpp, base.h\n│   │   │       ├── detect.cpp, detect.h\n│   │   │       └── segment.cpp, segment.h\n│   │   └── tensorrt/\n│   │       ├── CMakeLists.txt\n│   │       ├── engine/\n│   │       │   ├── tensorrt_engine.cpp\n│   │       │   └── tensorrt_engine.h\n│   │       ├── process/\n│   │       │   ├── cuda_postprocess.cu, .h\n│   │       │   └── cuda_preprocess.cu, .h\n│   │       └── task/\n│   │           ├── base.cpp, base.h\n│   │           ├── detect.cpp, detect.h\n│   │           └── segment.cpp, segment.h\n│   ├── compatibility/\n│   │   ├── CMakeLists.txt\n│   │   ├── cv_draw.hpp\n│   │   ├── json.hpp\n│   │   ├── logging.hpp\n│   │   ├── unified_config.cpp, .h\n│   │   ├── unified_result.h\n│   │   ├── unified_status.cpp, .h\n│   │   └── unified_type.h\n│   ├── extensions/\n│   │   ├── CMakeLists.txt\n│   │   └── oversize/\n│   │       ├── CMakeLists.txt\n│   │       ├── image_slicer.cpp, .h\n│   │       ├── oversize_processor.cpp, .h\n│   │       └── result_merger.cpp, .h\n│   ├── inference/\n│   │   ├── CMakeLists.txt\n│   │   ├── backend_factory.cpp, .h\n│   │   ├── engine.h\n│   │   ├── infer_base.cpp, .h\n│   │   ├── task_factory.cpp, .h\n│   │   └── task_type.h\n│   ├── infer_oversize.cpp\n│   └── infer_single.cpp\n└── .vscode/\n    ├── c_cpp_properties.json\n    ├── launch.json\n    ├── settings.json\n    └── tasks.json",
+    "file_count": 60,
+    "directory_count": 25,
+    "total_size": 180000,
+    "total_size_formatted": "175.8 KB",
+    "languages": {
+      "C++": 42,
+      "C/C++ Header": 28,
+      "CUDA": 2,
+      "CMake": 8
+    }
+  },
+  "readme": {
+    "content": "No README.md file found in the project.",
+    "path": null,
+    "encoding": "utf-8"
+  },
+  "git": {
+    "root": "D:/vscode/edge_infer",
+    "remote_url": "https://github.com/territoryLiu/edge_infer.git",
+    "commit_hash": "HEAD"
+  },
+  "metadata": {
+    "repo_path": "D:/vscode/edge_infer",
+    "has_readme": false,
+    "structure_truncated": false,
+    "readme_truncated": false
+  }
+}

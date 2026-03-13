@@ -1,0 +1,242 @@
+# TOC YAML for edge_infer project
+project:
+  name: "edge_infer"
+  description: "跨平台边缘推理框架，支持 RKNN、TensorRT、Ascend 等多种硬件后端的统一推理接口"
+  repo_base_url: "https://github.com/territoryLiu/edge_infer/blob"
+  ref_commit_hash: "HEAD"
+  language: "zh-CN"
+  updated_at: "2026-03-13"
+
+pages:
+  - id: edge_infer_01_overview
+    title: "项目概述"
+    filename: "01_overview.md"
+    description: "项目介绍、核心特性、技术栈和架构概览"
+    source_files:
+      - "CMakeLists.txt"
+      - "src/inference/engine.h"
+      - "src/inference/infer_base.h"
+      - "src/inference/backend_factory.h"
+      - "src/inference/task_factory.h"
+    sections:
+      - id: edge_infer_01_overview_intro
+        title: "项目简介"
+        autogen: true
+        diagrams_needed: true
+        diagram_types: ["flowchart"]
+      - id: edge_infer_01_overview_features
+        title: "核心特性"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_01_overview_tech_stack
+        title: "技术栈"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_01_overview_structure
+        title: "项目结构"
+        autogen: true
+        diagrams_needed: false
+    related_pages:
+      - edge_infer_02_architecture
+      - edge_infer_03_backends
+
+  - id: edge_infer_02_architecture
+    title: "系统架构"
+    filename: "02_architecture.md"
+    description: "系统架构设计、核心模块和模块间关系"
+    source_files:
+      - "src/inference/engine.h"
+      - "src/inference/infer_base.h"
+      - "src/inference/backend_factory.h"
+      - "src/inference/task_factory.h"
+      - "src/inference/task_type.h"
+      - "src/compatibility/unified_config.h"
+      - "src/compatibility/unified_result.h"
+      - "src/compatibility/unified_status.h"
+    sections:
+      - id: edge_infer_02_arch_overview
+        title: "架构概览"
+        autogen: true
+        diagrams_needed: true
+        diagram_types: ["flowchart"]
+      - id: edge_infer_02_arch_core_modules
+        title: "核心模块"
+        autogen: true
+        diagrams_needed: true
+        diagram_types: ["flowchart"]
+      - id: edge_infer_02_arch_data_flow
+        title: "数据流"
+        autogen: true
+        diagrams_needed: true
+        diagram_types: ["sequence"]
+    related_pages:
+      - edge_infer_01_overview
+      - edge_infer_03_backends
+
+  - id: edge_infer_03_backends
+    title: "推理后端"
+    filename: "03_backends.md"
+    description: "支持的推理后端及其实现"
+    source_files:
+      - "src/backends/rknn/engine/rknn_engine.h"
+      - "src/backends/rknn/engine/rknn_engine.cpp"
+      - "src/backends/tensorrt/engine/tensorrt_engine.h"
+      - "src/backends/tensorrt/engine/tensorrt_engine.cpp"
+      - "src/backends/ascend/engine/ascend_engine.h"
+      - "src/backends/ascend/engine/ascend_engine.cpp"
+    sections:
+      - id: edge_infer_03_backends_overview
+        title: "后端概览"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_03_backends_rknn
+        title: "RKNN 后端"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_03_backends_tensorrt
+        title: "TensorRT 后端"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_03_backends_ascend
+        title: "Ascend 后端"
+        autogen: true
+        diagrams_needed: false
+    related_pages:
+      - edge_infer_02_architecture
+      - edge_infer_04_tasks
+
+  - id: edge_infer_04_tasks
+    title: "任务类型"
+    filename: "04_tasks.md"
+    description: "支持的推理任务类型及实现"
+    source_files:
+      - "src/inference/task_type.h"
+      - "src/inference/task_factory.h"
+      - "src/inference/task_factory.cpp"
+      - "src/backends/rknn/task/base.h"
+      - "src/backends/rknn/task/detect.h"
+      - "src/backends/rknn/task/segment.h"
+      - "src/backends/tensorrt/task/detect.h"
+      - "src/backends/tensorrt/task/segment.h"
+      - "src/backends/ascend/task/detect.h"
+      - "src/backends/ascend/task/segment.h"
+    sections:
+      - id: edge_infer_04_tasks_overview
+        title: "任务类型概览"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_04_tasks_detect
+        title: "目标检测"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_04_tasks_segment
+        title: "实例分割"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_04_tasks_factory
+        title: "任务工厂"
+        autogen: true
+        diagrams_needed: true
+        diagram_types: ["flowchart"]
+    related_pages:
+      - edge_infer_03_backends
+      - edge_infer_05_configuration
+
+  - id: edge_infer_05_configuration
+    title: "配置系统"
+    filename: "05_configuration.md"
+    description: "统一配置系统和状态管理"
+    source_files:
+      - "src/compatibility/unified_config.h"
+      - "src/compatibility/unified_config.cpp"
+      - "src/compatibility/unified_status.h"
+      - "src/compatibility/unified_status.cpp"
+      - "src/compatibility/unified_type.h"
+      - "models/config/21.json"
+      - "models/config/30.json"
+    sections:
+      - id: edge_infer_05_config_overview
+        title: "配置概览"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_05_config_unified
+        title: "统一配置结构"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_05_config_status
+        title: "状态码系统"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_05_config_example
+        title: "配置示例"
+        autogen: true
+        diagrams_needed: false
+    related_pages:
+      - edge_infer_04_tasks
+      - edge_infer_06_extensions
+
+  - id: edge_infer_06_extensions
+    title: "扩展功能"
+    filename: "06_extensions.md"
+    description: "大尺寸图像处理等扩展功能"
+    source_files:
+      - "src/extensions/oversize/oversize_processor.h"
+      - "src/extensions/oversize/oversize_processor.cpp"
+      - "src/extensions/oversize/image_slicer.h"
+      - "src/extensions/oversize/image_slicer.cpp"
+      - "src/extensions/oversize/result_merger.h"
+      - "src/extensions/oversize/result_merger.cpp"
+      - "src/infer_oversize.cpp"
+    sections:
+      - id: edge_infer_06_ext_overview
+        title: "扩展功能概览"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_06_ext_oversize
+        title: "大尺寸图像处理"
+        autogen: true
+        diagrams_needed: true
+        diagram_types: ["flowchart"]
+      - id: edge_infer_06_ext_slicer
+        title: "图像切片器"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_06_ext_merger
+        title: "结果合并器"
+        autogen: true
+        diagrams_needed: false
+    related_pages:
+      - edge_infer_05_configuration
+      - edge_infer_07_quickstart
+
+  - id: edge_infer_07_quickstart
+    title: "快速开始"
+    filename: "07_quickstart.md"
+    description: "快速开始指南和示例代码"
+    source_files:
+      - "src/infer_single.cpp"
+      - "src/infer_oversize.cpp"
+      - "CMakeLists.txt"
+    sections:
+      - id: edge_infer_07_qs_prerequisites
+        title: "环境要求"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_07_qs_build
+        title: "编译构建"
+        autogen: true
+        diagrams_needed: false
+      - id: edge_infer_07_qs_usage
+        title: "使用示例"
+        autogen: true
+        diagrams_needed: true
+        diagram_types: ["sequence"]
+    related_pages:
+      - edge_infer_01_overview
+      - edge_infer_02_architecture
+
+notes:
+  - "项目使用 C++17 标准"
+  - "支持 RKNN (瑞芯微 NPU)、TensorRT (NVIDIA GPU)、Ascend (华为 NPU) 三种后端"
+  - "主要支持 YOLOv8 模型的目标检测和实例分割任务"
+  - "包含大尺寸图像处理的扩展功能"

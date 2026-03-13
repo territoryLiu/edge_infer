@@ -1,0 +1,43 @@
+{
+    "task_name": "酵母",
+    "preferred_backend": "tensorrt",
+    "model_task": "segmentation",
+    "model_type": "yolov8",
+    "model_file": "BC1600.21.20250618.engine",
+    "classes": [
+        "alive",
+        "dead",
+        "CM"
+    ],
+    "mapSize": [
+        [
+            160,
+            160
+        ],
+        [
+            80,
+            80
+        ],
+        [
+            40,
+            40
+        ]
+    ],
+    "model_input_size": [
+        1280,
+        1280
+    ],
+    "conf": 0.25,
+    "iou": 0.5,
+    "gray_dead": false,
+    "dead_slide": false,
+    "enhance": false,
+    "Particle_size_calibration": 3,
+    "large_object_classes": [
+        "CM"
+    ],
+    "num_threads": 4,
+    "not_plot": false,
+    "model_index": 21,
+    "input_data_type": "uint8"
+}

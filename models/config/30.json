@@ -1,0 +1,35 @@
+{
+    "task_name": "红白细胞",
+    "preferred_backend": "tensorrt",
+    "model_task": "detection",
+    "model_type": "yolov8",
+    "model_file": "BC1600.30.20240223.engine",
+    "classes": [
+        "RBC",
+        "WBC"
+    ],
+    "mapSize": [
+        [
+            80,
+            80
+        ],
+        [
+            40,
+            40
+        ],
+        [
+            20,
+            20
+        ]
+    ],
+    "model_input_size": [
+        640,
+        640
+    ],
+    "conf": 0.1,
+    "iou": 0.2,
+    "large_object_classes": [],
+    "num_threads": 4,
+    "not_plot": false,
+    "model_index": 30
+}

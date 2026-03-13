@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "pages_validated": 7,
+    "pages_missing": 0,
+    "sections_validated": 24,
+    "sections_missing": 0,
+    "total_errors": 0,
+    "total_warnings": 0,
+    "is_valid": true
+  },
+  "errors": [],
+  "warnings": [],
+  "pages": [
+    {
+      "filename": "01_overview.md",
+      "page_id": "edge_infer_01_overview",
+      "sections_found": 4,
+      "autogen_sections": 4,
+      "status": "✅"
+    },
+    {
+      "filename": "02_architecture.md",
+      "page_id": "edge_infer_02_architecture",
+      "sections_found": 3,
+      "autogen_sections": 3,
+      "status": "✅"
+    },
+    {
+      "filename": "03_backends.md",
+      "page_id": "edge_infer_03_backends",
+      "sections_found": 4,
+      "autogen_sections": 4,
+      "status": "✅"
+    },
+    {
+      "filename": "04_tasks.md",
+      "page_id": "edge_infer_04_tasks",
+      "sections_found": 4,
+      "autogen_sections": 4,
+      "status": "✅"
+    },
+    {
+      "filename": "05_configuration.md",
+      "page_id": "edge_infer_05_configuration",
+      "sections_found": 4,
+      "autogen_sections": 4,
+      "status": "✅"
+    },
+    {
+      "filename": "06_extensions.md",
+      "page_id": "edge_infer_06_extensions",
+      "sections_found": 4,
+      "autogen_sections": 4,
+      "status": "✅"
+    },
+    {
+      "filename": "07_quickstart.md",
+      "page_id": "edge_infer_07_quickstart",
+      "sections_found": 3,
+      "autogen_sections": 3,
+      "status": "✅"
+    }
+  ]
+}

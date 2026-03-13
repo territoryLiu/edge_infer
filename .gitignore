@@ -1,0 +1,8 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+/3rdparty
+/librknn_api
+/workspace
+/build
+/models/weights/
